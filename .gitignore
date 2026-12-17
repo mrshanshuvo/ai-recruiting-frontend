@@ -7,3 +7,8 @@ coverage/
 
 # Editor & Attack Vector Defense
 config.bat
+
+# Ignore all env files except examples
+.env
+.env.*
+!.env.example

@@ -8,7 +8,7 @@ React 18 single-page application built with Vite, TypeScript, and Tailwind CSS. 
 - **State & Data Fetching**: Native React state & TanStack React Query patterns
 - **Icons**: Lucide React
 - **Real-Time Streaming**: Native HTTP Server-Sent Events (`EventSource`) listening on `/api/chat/stream/:conversationId`
-- **Routing**: React Router v6 (`/`, `/jobs`, `/jobs/:id`, `/jobs/:id/dashboard`, `/mock-booking/:token`)
+- **Routing**: React Router v6 (`/`, `/chat/:id`, `/candidates`, `/jobs`, `/jobs/:id`, `/jobs/:id/dashboard`, `/mock-booking/:token`)
 - **Reverse Proxy**: Nginx Alpine with `proxy_buffering off;`, HTTP/1.1, and 300s timeout for SSE streams
 
 ## Quick Start
@@ -30,7 +30,7 @@ The standalone frontend container runs Nginx to serve the SPA and proxies API re
 
 **Startup Order**:
 1. **First**, ensure the backend API is running and listening on host port 4000.
-2. **Second**, from within this `apps/frontend` directory, launch the frontend container:
+2. **Second**, from the repository root, launch the frontend container:
 ```bash
 # Build and launch standalone frontend container on port 5173
 docker compose up --build -d
